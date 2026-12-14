@@ -1,5 +1,5 @@
 fastapi>=0.115,<1
 uvicorn[standard]>=0.30,<1
 pydantic>=2.14.4,<3
-httpx>=0.27
+httpx>=0.29.0
 diplomacy==1.2.0
